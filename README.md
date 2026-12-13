@@ -7,9 +7,9 @@
 
   <!-- Social & Portfolio Badges -->
   <p>
-    <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-    <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="[Portfolio](https://ohyhaque.tech/)"/></a>
+    <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="[LinkedIn](https://www.linkedin.com/in/ohy-haque/)"/></a>
+    <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="ohyhaque4201@gmail.com"/></a>
   </p>
 </div>
 
@@ -19,7 +19,7 @@
 - 🎓 Pursuing a B.Sc. in **Computer Science & Engineering**
 - 🛠️ Love building across the stack—from **web apps and bots** to **low-level systems and IoT**
 - 🌱 Currently exploring: **https://www.ohyhaque.tech/**
-- 💬 Ask me about: **Web Development, Databases, C/C++, or Hackathon projects**
+- 💬 Ask me about: **Web Development, Databases, C/C++**
 
 ---
 
