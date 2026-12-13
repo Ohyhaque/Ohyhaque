@@ -7,9 +7,9 @@
 
   <!-- Social & Portfolio Badges -->
   <p>
-    <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="[Portfolio](https://ohyhaque.tech/)"/></a>
-    <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="[LinkedIn](https://www.linkedin.com/in/ohy-haque/)"/></a>
-    <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="ohyhaque4201@gmail.com"/></a>
+    <a href="https://ohyhaque.tech/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="[Portfolio]"/></a>
+    <a href="https://www.linkedin.com/in/ohy-haque/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="[LinkedIn]"/></a>
+    <a href="mailto:ohyhaque4201@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="[Gmail]"/></a>
   </p>
 </div>
 
