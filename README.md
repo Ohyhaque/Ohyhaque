@@ -57,11 +57,11 @@
 
 ### 🚀 Featured Projects
 
-| Project | Description | Tech Stack
+| Project | Description | Tech Stack | Process |
 | :--- | :--- | :--- | :--- |
-| **Campus lost-and-found website** | Can upload lost items and found items in campus for students to find their belongings. | `C` `MySQL` `JS`
-| **SOS Emergency App** | An App for  Emergency Cases. | `HTML/CSS` `PHP`
-| **Next JS Ai Chat Bot** | Ai Chat bot. | `Node.js` `Discord.js` `Typescript`
+| **Campus lost-and-found website** | Can upload lost items and found items in campus for students to find their belongings. | `C` `MySQL` `JS` | Done |
+| **SOS Emergency App** | An App for  Emergency Cases. | `HTML/CSS` `PHP` | Done |
+| **Next JS Ai Chat Bot** | Ai Chat bot. | `Node.js` `Discord.js` `Typescript` | Processing |
 
 ---
 
