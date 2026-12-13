@@ -59,9 +59,9 @@
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Project 1 Name]** | Brief 1-line summary of what problem it solves. | `C` `MySQL` `JS` | [Live Demo](#) • [Repo](#) |
-| **[Project 2 Name]** | Brief 1-line summary (e.g., Real-time multiplayer game). | `HTML/CSS` `Firebase` | [Live Demo](#) • [Repo](#) |
-| **[Project 3 Name]** | Brief 1-line summary (e.g., Automation bot or IoT prototype). | `Node.js` `Discord.js` | [Live Demo](#) • [Repo](#) |
+| **Campus lost-and-found website** | Can upload lost items and found items in campus for students to find their belongings. | `C` `MySQL` `JS`
+| **SOS Emergency App ** | An App for  Emergency Cases. | `HTML/CSS` `PHP`
+| **Next JS Ai Chat Bot** | Ai Chat bot. | `Node.js` `Discord.js` `Typescript`
 
 ---
 
